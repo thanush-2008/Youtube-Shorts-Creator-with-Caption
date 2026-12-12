@@ -1,0 +1,6 @@
+gradio
+yt-dlp
+faster-whisper
+av==16.1.0
+requests
+opencv-python<5
